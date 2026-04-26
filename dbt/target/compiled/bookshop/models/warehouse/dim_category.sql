@@ -1,0 +1,1 @@
+SELECT * FROM BOOKSHOP.STAGGING.stg_category

@@ -1,0 +1,29 @@
+name: 'bookshop'
+version: '1.0.0'
+config-version: 2
+
+profile: 'bookshop'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  bookshop:
+    staging:
+      +schema: STAGGING
+      +materialized: table
+      +database: BOOKSHOP
+    warehouse:
+      +schema: WAREHOUSE
+      +materialized: table
+      +database: BOOKSHOP
+    marts:
+      +schema: MARTS
+      +materialized: table
+      +database: BOOKSHOP
